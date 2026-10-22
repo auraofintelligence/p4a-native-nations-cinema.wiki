@@ -36,3 +36,9 @@ Any decision recorded separately:
 For withdrawal or correction, avoid quoting the removed material or naming a requester without permission. Revision-history and external-copy limits are described in [Authority and withdrawal](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki/Authority-and-Withdrawal).
 
 [Progress and decisions](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki/Progress-and-Decisions) · [Wiki home](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki/Home)
+
+## Publication verified: 23 October 2026
+
+Published 15 substantive pages plus `_Sidebar.md` and `_Footer.md` to this project's separate GitHub Wiki. Git push succeeded; the rendered Home, page count and custom sidebar were checked. Internal wiki links were checked against the publication set. Source commit: `26c6aceb79ffefe34d212c666c00ee8bd4e34f9a`. See [wiki history](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki/Home/_history).
+
+The original website repository and its deployment were not uploaded. The wiki's practices remain optional editorial material; source dates and local decision states remain unchanged.

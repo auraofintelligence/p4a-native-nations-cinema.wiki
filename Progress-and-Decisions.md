@@ -51,3 +51,9 @@ An editorial maintainer can decide a wiki wording correction within their role. 
 A checked source, a clarified unknown, a safe removal map, a useful critique or a documented refusal can all move work forward. Counts of pages, contributions or participants cannot substitute for those outcomes. Never turn the work board into a ranking of people or nations.
 
 [Evidence and review](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki/Evidence-and-Review) · [Change log](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki/Change-Log) · [Wiki home](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki/Home)
+
+## Wiki publication verified: 23 October 2026
+
+The 15-page [GitHub Wiki](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki) and its sidebar/footer were published separately from the website. The rendered Home and sidebar were inspected after publication. The publication source commit is `26c6aceb79ffefe34d212c666c00ee8bd4e34f9a`; [page history](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki/Home/_history) records wiki revisions. Internal wiki targets were checked against the complete Markdown set.
+
+No website source was pushed and no website deployment was performed. Editorial publication is not community approval, a fresh factual source review or a pilot result.
