@@ -17,6 +17,19 @@ Each nation chooses its own name, language, law, culture, priorities, protocols 
 | Update the wiki without losing connections | [Maintaining the wiki](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki/Maintaining-the-Wiki) |
 | See the scope of editorial changes | [Change log](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki/Change-Log) |
 
+## Work on the next useful question
+
+The wiki connects **12 open questions in 6 work areas**. They cover orientation, authority, source currency, infrastructure, locally chosen observation and maintenance. Preparing these questions and templates is documentation progress. No community approval, chosen local protocol, tool adoption or demonstrated result is recorded by this edition.
+
+| Starting point | What it helps you do |
+| --- | --- |
+| [Project map](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki/Project-Map) | See which rooms and connected projects depend on each other, with their authority boundaries. |
+| [Questions and work](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki/Questions-and-Work) | Pick a concrete open question and see the useful output, evidence and decision still needed. |
+| [Progress and decisions](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki/Progress-and-Decisions) | Distinguish documentation produced from source checks, relevant people's decisions and results. |
+| [Evidence and review](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki/Evidence-and-Review) | Keep a claim, source, permission and decision scope connected. |
+| [Agent maintenance](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki/Agent-Maintenance) | Give an assistant a bounded job with explicit sources, file boundaries and a useful handover. |
+| [Glossary](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki/Glossary) | Find plain-language meanings and links to the full explanations. |
+
 ## Two optional practices
 
 The wiki adds two practical methods to inspect, adapt or refuse:
@@ -46,3 +59,5 @@ The [UNGA81 library](https://auraofintelligence.github.io/UNGA81-Luke-Hayes/libr
 Wiki editorial edition: **23 October 2026**. The original source rooms carry July 2026 research stamps; those claims were not freshly verified by this wiki update. See [Sources and status](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki/Sources-and-Status).
 
 The Markdown pages in this GitHub Wiki are the editable wiki content. Wiki revisions and the original website are separate publications. Updating this wiki does not require generating or publishing a website version.
+
+No website source upload or website deployment is part of this wiki edition. The linked original rooms may retain earlier language. This wiki states its own nation-led framing and keeps the author's proposals separate.

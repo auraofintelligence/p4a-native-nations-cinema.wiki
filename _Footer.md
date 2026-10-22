@@ -1,0 +1,3 @@
+[Wiki home](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki/Home) · [Questions](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki/Questions-and-Work) · [Progress](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki/Progress-and-Decisions) · [Authority and withdrawal](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki/Authority-and-Withdrawal)
+
+Each people chooses its own authority, protocols and whether to engage. Sources, author proposals and author culture remain distinct. Links imply no endorsement. Wiki publication is separate from website publication.
